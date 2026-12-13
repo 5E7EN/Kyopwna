@@ -16,6 +16,7 @@ Bootloader unlock for Kyocera E4610 (and others)
 ### As with all my tools, I take no responsibility for anything that happens to your device as a result of usage.
 ### Read through the instructions once first and understand what it entails before continuing!
 
+This is the first known publicly-released PoC of this exploit.  
 This guide is for the E4610 only. Other devices with the MSM8909 SoC are supported, but the payload needs to be modified accordingly.  
 If you want to see your device added, please open an issue.  
 This guide assumes you are running Linux and are comfortable with its command line.  
